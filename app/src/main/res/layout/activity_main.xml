@@ -1,0 +1,156 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/paper">
+
+    <!-- Cabecera institucional -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_header"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:gravity="center">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginHorizontal="28dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/uteq_logo"
+            android:contentDescription="@string/brand" />
+
+    </LinearLayout>
+
+    <!-- Título de la sección -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/paper"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/section_title"
+            style="@style/SectionTitle"
+            android:paddingHorizontal="2dp"
+            android:accessibilityHeading="true" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:background="@color/gold" />
+
+    </LinearLayout>
+
+    <!-- Contenido de las publicaciones -->
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/publications"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingHorizontal="12dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="12dp"
+            android:clipToPadding="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="12dp"
+            android:scrollbars="none"
+            android:visibility="gone" />
+
+        <!-- Indicadores de carga y mensajes -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp">
+
+            <ProgressBar
+                android:id="@+id/progress"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminateTint="@color/green"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/status"
+                style="@style/Status"
+                android:accessibilityLiveRegion="polite" />
+
+            <Button
+                android:id="@+id/retry"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_action_button"
+                android:paddingHorizontal="24dp"
+                android:textColor="@color/green"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:elevation="0dp"
+                android:stateListAnimator="@null"
+                android:text="@string/retry"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Separador de navegación -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <!-- Navegación inferior -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/paper"
+        android:paddingHorizontal="10dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/nav_news"
+            style="@style/Tab"
+            android:layout_marginEnd="4dp"
+            android:text="@string/news"
+            android:drawableTop="@drawable/ic_news" />
+
+        <Button
+            android:id="@+id/nav_videos"
+            style="@style/Tab"
+            android:layout_marginHorizontal="4dp"
+            android:text="@string/videos"
+            android:drawableTop="@drawable/ic_videos" />
+
+        <Button
+            android:id="@+id/nav_magazines"
+            style="@style/Tab"
+            android:layout_marginStart="4dp"
+            android:text="@string/magazines"
+            android:drawableTop="@drawable/ic_magazines" />
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,24 @@
+<resources>
+
+    <!-- Colores institucionales -->
+    <color name="green">#12613E</color>
+    <color name="gold">#F4CE4B</color>
+
+    <!-- Fondos y superficies -->
+    <color name="paper">#FFFFFF</color>
+    <color name="surface">#F4F8F5</color>
+    <color name="divider">#DCE9DF</color>
+
+    <!-- Colores de texto -->
+    <color name="dark">#17362A</color>
+    <color name="muted">#53665A</color>
+
+    <!-- Colores complementarios -->
+    <color name="green_light">#D9EEE0</color>
+    <color name="green_dark">#0A452B</color>
+    <color name="gold_light">#FFF4C9</color>
+    <color name="youtube_red">#ED2626</color>
+    <color name="error">#BA1A1A</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

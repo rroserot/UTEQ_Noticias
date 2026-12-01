@@ -1,0 +1,73 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Fondo verde institucional -->
+
+    <path
+        android:fillColor="#12613E"
+        android:pathData="M26,0 H94 Q120,0 120,26 V94 Q120,120 94,120 H26 Q0,120 0,94 V26 Q0,0 26,0 Z" />
+
+    <!-- Contorno del periodico -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M36,19 H84 Q89,19 89,24 V59 Q89,64 84,64 H36 Q31,64 31,59 V24 Q31,19 36,19 Z" />
+
+    <!-- Imagen del periodico -->
+
+    <path
+        android:fillColor="#F4CE4B"
+        android:pathData="M40,27 H54 Q56,27 56,29 V52 Q56,54 54,54 H40 Q38,54 38,52 V29 Q38,27 40,27 Z" />
+
+    <!-- Lineas de texto -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M63,29 H80 M63,37 H80 M63,45 H80 M63,53 H80" />
+
+    <!-- Letra U -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M24,73 V85 Q24,91 31,91 Q38,91 38,85 V73" />
+
+    <!-- Letra T -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M43,73 H61 M52,73 V92" />
+
+    <!-- Letra E -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M81,73 H66 V91 H81 M66,82 H78" />
+
+    <!-- Letra Q -->
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:pathData="M93,73 C81,73 81,91 93,91 C105,91 105,73 93,73 Z M95,86 L103,94" />
+
+    <!-- Linea amarilla inferior -->
+
+    <path
+        android:strokeColor="#F4CE4B"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M38,101 H82" />
+
+</vector>

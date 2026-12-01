@@ -1,0 +1,63 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="14dp">
+
+    <!-- Categoria de la noticia -->
+
+    <TextView
+        android:id="@+id/publication_category"
+        style="@style/Category"
+        android:background="@drawable/bg_category"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Titular -->
+
+    <TextView
+        android:id="@+id/publication_title"
+        style="@style/PublicationTitle"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Imagen de portada -->
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:background="@drawable/bg_card"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/publication_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@color/surface"
+            android:importantForAccessibility="no" />
+
+    </FrameLayout>
+
+    <!-- Fecha de publicacion -->
+
+    <TextView
+        android:id="@+id/publication_date"
+        style="@style/Metadata"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="6dp"
+        android:drawableStart="@drawable/ic_calendar" />
+
+    <!-- Enlace a la noticia completa -->
+
+    <TextView
+        android:id="@+id/publication_link"
+        style="@style/PublicationLink"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_action_button"
+        android:drawableStart="@drawable/ic_link"
+        android:paddingHorizontal="14dp"
+        android:text="@string/read_news" />
+
+</LinearLayout>

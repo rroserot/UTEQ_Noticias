@@ -1,0 +1,72 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="14dp">
+
+    <!-- Titulo del video -->
+
+    <TextView
+        android:id="@+id/publication_title"
+        style="@style/PublicationTitle"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Miniatura del video -->
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:background="@drawable/bg_card"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/publication_cover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:background="@color/surface"
+            android:contentDescription="@string/watch_video"
+            android:focusable="true"
+            android:clickable="true"
+            android:foreground="?android:attr/selectableItemBackground" />
+
+        <!-- Icono circular de reproduccion -->
+
+        <ImageView
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_play_button"
+            android:src="@drawable/ic_play"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no" />
+
+    </FrameLayout>
+
+    <!-- Fecha de publicacion -->
+
+    <TextView
+        android:id="@+id/publication_date"
+        style="@style/Metadata"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="6dp"
+        android:drawableStart="@drawable/ic_calendar" />
+
+    <!-- Enlace para abrir YouTube -->
+
+    <TextView
+        android:id="@+id/publication_link"
+        style="@style/PublicationLink"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_action_button"
+        android:drawableStart="@drawable/ic_videos"
+        android:paddingHorizontal="14dp"
+        android:text="@string/watch_video" />
+
+</LinearLayout>
